@@ -1,0 +1,18 @@
+# backend/requirements.txt
+
+# Flask and extensions
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+Flask-Migrate==4.0.7
+Flask-Cors==4.0.1
+
+# Database driver (for PostgreSQL, if you use it later)
+# psycopg2-binary
+
+# AI and Machine Learning
+google-generativeai==0.7.1
+sentence-transformers==3.0.1
+chromadb==0.5.3
+
+# Utilities
+python-dotenv==1.0.1
